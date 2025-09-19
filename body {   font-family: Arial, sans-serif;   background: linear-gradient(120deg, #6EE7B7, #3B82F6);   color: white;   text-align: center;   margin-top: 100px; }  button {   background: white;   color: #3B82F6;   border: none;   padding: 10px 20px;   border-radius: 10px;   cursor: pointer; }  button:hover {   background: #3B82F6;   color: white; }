@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>About Me 😎</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Hello, I'm J2!</h1>
+  <p>Welcome to my super cool webpage 🚀</p>
+  <button onclick="sayHi()">Click me</button>
+  <script src="script.js"></script>
+</body>
+</html>
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(120deg, #6EE7B7, #3B82F6);
+  color: white;
+  text-align: center;
+  margin-top: 100px;
+}
+
+button {
+  background: white;
+  color: #3B82F6;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #3B82F6;
+  color: white;
+}
+function sayHi() {
+  alert("Hi there 👋 — you're awesome!");
+}
+
